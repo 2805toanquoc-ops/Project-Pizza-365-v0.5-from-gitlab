@@ -1,0 +1,125 @@
+:root {
+    --main-brand-color: #00628f;
+    --button-yellow-color: #e0a800;
+    --main-hover-color: #0E86D4;
+    --border-radius: 6px;
+}
+
+/* Background */
+.bg-main-brand {
+    background-color: var(--main-brand-color);
+}
+
+.bg-header {
+    background-color: #edbfc9;
+}
+
+.bg-brand-01 {
+    background-color: #68BBE3;
+}
+
+.bg-brand-02 {
+    background-color: #0E86D4;
+}
+
+.bg-brand-03 {
+    background-color: #055C9D;
+}
+
+.bg-brand-04 {
+    background-color: #003060;
+}
+
+/* Navigation */
+a.nav-link {
+    color: var(--main-brand-color) !important;
+    font-weight: bold;
+    transition: color 0.2s ease;
+}
+
+a.nav-link:hover {
+    color: var(--main-hover-color) !important;
+}
+
+/* Text */
+.text-main {
+    color: var(--main-brand-color);
+}
+
+.text-second {
+    color: #0E86D4;
+}
+
+/* Green Button */
+.btn-green {
+    color: #fff;
+    background-color: var(--main-brand-color);
+    border-color: var(--main-brand-color);
+    display: inline-block;
+    width: 100%;
+    font-weight: 500;
+    text-align: center;
+    border-radius: var(--border-radius);
+    line-height: 1.5;
+    cursor: pointer;
+    padding: .45rem .85rem;
+    font-family: inherit;
+    border: 1px solid transparent;
+    outline: none;
+    transition: all 0.2s ease;
+}
+
+.btn-green:hover {
+    color: #fff;
+    background-color: var(--main-hover-color);
+    border-color: var(--main-hover-color);
+    box-shadow: 0 4px 10px rgba(14, 134, 212, 0.25);
+    transform: translateY(-2px);
+}
+
+/* Yellow Button */
+.btn-yellow {
+    color: #212529;
+    background-color: var(--button-yellow-color);
+    border-color: var(--button-yellow-color);
+    display: inline-block;
+    font-weight: 500;
+    text-align: center;
+    width: 100%;
+    border-radius: var(--border-radius);
+    line-height: 1.5;
+    cursor: pointer;
+    padding: .45rem .85rem;
+    font-family: inherit;
+    border: 1px solid transparent;
+    outline: none;
+    transition: all 0.2s ease;
+}
+
+.btn-yellow:hover {
+    color: #212529;
+    background-color: #d39e00;
+    border-color: #d39e00;
+    box-shadow: 0 4px 10px rgba(211, 158, 0, 0.25);
+    transform: translateY(-2px);
+}
+
+/* Button Effects */
+button:hover,
+button:active,
+button:focus {
+    outline: none;
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+/* Focus */
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: var(--main-hover-color);
+    box-shadow: 0 0 0 3px rgba(14, 134, 212, 0.15);
+    outline: none;
+}
